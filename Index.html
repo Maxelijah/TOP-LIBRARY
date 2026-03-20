@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shelf">
+      <dialog class="dialogModal" closedby="any">
+        <fieldset>
+          <legend>BOOK DETAILS</legend>
+
+          <form action="#" method="post" class="form">
+            <label for="bookTitle"> Book title: </label>
+            <input type="text" name="bookTitle" id="bookTitle" required />
+            <br />
+            <label for="bookAuthor">Author: </label>
+            <input
+              type="text"
+              name="bookAuthor"
+              id="bookAuthor"
+              required
+            /><br />
+            <label for="bookPages">Number of Pages: </label>
+
+            <input type="number" name="bookPages" id="bookPages" required />
+            <br />
+            <label for="readBook"> Have you read the book </label>
+            <input
+              type="checkbox"
+              name="readBook"
+              id="readBook"
+              value="1"
+              checked
+            /><br class="hr-mod" />
+            <button type="submit" class="btn">Submit</button>
+            <button type="button" class="closeModal btn">Close Modal</button>
+          </form>
+        </fieldset>
+      </dialog>
+      <h2 class="shelfTopic">TOTAL BOOKS</h2>
+      <button type="button" class="openModal btn">NEW BOOK</button>
+      <div class="books"></div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

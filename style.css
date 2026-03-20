@@ -1,0 +1,38 @@
+body {
+    background-color: antiquewhite;
+}
+.books {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.closeModal {
+    margin: 20px;
+}
+
+.btn {
+    background-color: antiquewhite;
+    border-radius: 8px;
+    color: red;
+    border: 1px solid blue;
+    padding: 10px;
+}
+
+.shelf {
+    padding: 20px;
+    background-color: rgb(2, 255, 238);
+}
+
+.divX {
+    width: 200px;
+    background-color: rgb(183, 43, 226);
+    padding: 30px;
+    border-radius: 20px;
+    margin: 20px 10px;
+    color: white;
+}
+
+dialog {
+    background-color: rgb(0, 252, 105);
+}
